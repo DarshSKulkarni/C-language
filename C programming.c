@@ -1,34 +1,19 @@
-#include<stdio.h>
-int square(int n);
-int sqrsum(int result);
+#include <stdio.h>
 
 int main() {
-    int n;
-    printf("please enter yor number");
-    scanf("%d",  & n);
-    int result = square(n);
+    int x = 4;
+    int y = 9;
 
-    printf("the sum of squares is %d", sqrsum(n) );
+    int *p = &x;
+    int *q = p;
+
+    *q = *p + y;
+
+    p = &y;
+
+    *p = *p - x;
+
+    printf("%d %d\n", x, y);
+
     return 0;
 }
-
-int square(int n) {
-
- n = n*n;
- 
- return n; 
-
-
-}
-
-int sqrsum(int n) {
-
-    if ( n == 0)
-    {return 0; }
-      
-     n = square(n) + sqrsum(n-1);
-
-    return n;
-}
-
--
