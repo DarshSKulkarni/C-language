@@ -5,10 +5,16 @@
 
 int main() {
 
-int value = 12;
-   int  *ptr = &value;
-    *ptr = *ptr + 5;
-    printf("%d \n", *ptr);
-    printf("int value %d", value);
+int x= 12;
+int y= 13;
+
+    int *p= &x;
+    int *q = &y;
+    
+    int *z= *p;
+    int *p= *q;
+    int *q= *z;
+
+    printf("%d, %d", x,y);
     return 0;
 }
