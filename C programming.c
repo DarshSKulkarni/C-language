@@ -11,9 +11,9 @@ int y= 13;
     int *q = &y;
     
   
-int temp = *p; // this int is equal to value stored in p i.e. x. 
-   x = *q;
-    y = temp;
+int temp = *p;  
+   *p = *q;
+    *q = temp;
     
 
     printf("%d, %d", x,y);
