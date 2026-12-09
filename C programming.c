@@ -1,20 +1,31 @@
-// Online C compiler (editor)
-// Write and run C online using this editor.
-
 #include <stdio.h>
+#include <limits.h>
 
 int main() {
+    int arr[] = {12, 35, 1, 10, 34, 1};
+    int n = sizeof(arr) / sizeof(arr[0]);
 
- int x = 10;
-int y = 20;
-int *p = &x;
+    // Initialize largest and second largest to the minimum possible integer
+    int largest = INT_MIN;
+    int second_largest = INT_MIN;
 
-*p = 50;
-p = &y;
+    for (int i = 0; i < n; i++) {
+        // If current element is greater than largest, update both
+        if (arr[i] > largest) {
+            second_largest = largest;
+            largest = arr[i];
+        } 
+        // If current element is between largest and second_largest (and not a duplicate)
+        else if (arr[i] > second_largest && arr[i] != largest) {
+            second_largest = arr[i];
+        }
+    }
 
-printf("%d", x);
-printf("%d", y);
+    if (second_largest == INT_MIN) {
+        printf("There is no second largest element.\n");
+    } else {
+        printf("The second largest element is: %d\n", second_largest);
+    }
+
     return 0;
 }
-
-// readme/learnings -  we first changed the value stored in *p which is pointing to x btw, to 50. then we said that address stored in p, which is of x, is to be overrwiten by address of y, so now the pointer points to y, NOT overwriting it's valu , since no operation is done further.
