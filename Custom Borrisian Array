@@ -1,0 +1,20 @@
+#include<stdio.h>
+int main(){
+    int boris[4];
+    printf("please enter your first element out of 4 \n");
+    scanf("%d", & boris[0]);
+    printf("please enter your second element out of 4 \n");
+    scanf("%d", & boris[1]);
+    printf("please enter your third element out of 4 \n");
+    scanf("%d", & boris[2]);
+    printf("please enter your fourth element out of 4 \n");
+    scanf("%d", & boris[3]);
+    printf("%d \n", boris[0]);
+     boris[3] = 67;
+    for ( int i=0; i<4; i++){
+        printf("%d \n", boris[i]);
+    }
+
+
+    
+}
