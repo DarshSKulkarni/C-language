@@ -1,0 +1,12 @@
+#include<stdio.h>
+int main(){
+    int boris[4] = {67,89,1011,1213};
+    printf("%d \n", boris[0]);
+     boris[3] = 67;
+    for ( int i=0; i<4; i++){
+        printf("%d \n", boris[i]);
+    }
+
+
+    
+}
