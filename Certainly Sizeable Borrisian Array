@@ -1,0 +1,20 @@
+#include<stdio.h>
+int main(){
+    int n;
+    printf("please enter number of entries");
+    scanf("%d", & n);
+    int boris[n];
+
+    printf("please enter %d integers \n", n);
+    int i;
+    for(i=0; i<n; i++ )
+    { scanf("%d", & boris[i]);    
+    }
+    
+    for ( int i=0; i<n; i++){
+        printf("%d \t", boris[i]);
+    }
+
+printf("size of array in bytes is \n %d", sizeof(boris));
+    
+}
