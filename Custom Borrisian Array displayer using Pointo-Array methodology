@@ -1,0 +1,23 @@
+// Online C compiler (editor)
+// Write and run C online using this editor.
+
+#include <stdio.h>
+
+int main() {
+int n;
+    printf("please enter no. of entries", n);
+    scanf("%d", & n);
+int i;
+int boris[n];
+ for (i=0;i<n;i++){
+     printf("enter your %d entry", i+1);
+     scanf("%d", & boris[i]);
+ }
+    printf("[ \t");
+    for (i=0;i<n;i++){
+    printf("%d \t", *(boris+i));
+        
+    }
+    printf("]");
+    return 0;
+    }
