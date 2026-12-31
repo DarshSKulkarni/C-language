@@ -1,0 +1,19 @@
+please enter first number#include<stdio.h>
+int main() {
+int a,b;
+printf("please enter first number");
+scanf("%d", &  a);
+printf("please enter second number");
+scanf("%d", &  b);
+int *p, *q; 
+p= &a;
+q= &b;
+int temp;
+temp = *p;
+*p = *q;
+*q = temp;
+ 
+printf("%d %d", a, b );
+return 0;
+    
+}
